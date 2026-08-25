@@ -4,90 +4,145 @@
 
 This project analyzes sales performance and profitability using the Superstore dataset.
 
-The analysis focuses on identifying regional performance differences, sub-category profitability, discount patterns, and potential areas for business improvement.
+The analysis was conducted using Microsoft Excel and Power Query to clean, explore, and analyze transactional sales data, with a focus on regional performance, sub-category profitability, discount patterns, and profit margins.
 
-This project was developed as part of a Data Analyst portfolio to demonstrate practical skills in data cleaning, exploratory data analysis, Excel analysis, visualization, and business insight generation.
+The objective is to demonstrate an end-to-end data analysis workflow, from raw data preparation to business-oriented insights and dashboard development.
 
 ## Business Questions
 
-The analysis aims to answer several business questions:
+This analysis aims to answer:
 
 * Which regions generate the highest sales and profit?
 * Which regions have the strongest and weakest profit margins?
-* Which sub-categories contribute positively or negatively to profitability?
-* Is there a relationship between discount levels and profit margin?
-* Which sub-categories show significant profitability differences between regions?
-* Which areas should management investigate for potential improvement?
+* Which product sub-categories contribute positively or negatively to profitability?
+* How do discount levels differ across regions and sub-categories?
+* Which sub-categories show negative profitability?
+* Which areas may require further investigation from a business perspective?
 
 ## Dataset
 
-The project uses the Superstore sales dataset containing transactional-level sales data.
+The dataset contains transactional sales information, including:
 
-Key fields include:
-
-* Order information
+* Order and shipping information
 * Customer information
 * Geographic information
-* Product category and sub-category
+* Product categories and sub-categories
 * Sales
 * Quantity
 * Discount
 * Profit
 
-## Analysis Process
+## Data Preparation
 
-The project follows these main steps:
+The data was prepared using Power Query and Microsoft Excel.
 
-1. Data profiling and inspection
-2. Data cleaning and preparation
-3. Exploratory Data Analysis (EDA)
-4. Regional sales and profitability analysis
-5. Sub-category profitability analysis
-6. Discount and profit margin analysis
-7. Comparative regional analysis
-8. Dashboard and business insight generation
+Key data preparation steps included:
 
-## Tools Used
+* Reviewing the dataset structure and data quality
+* Standardizing region values
+* Checking missing values in Customer ID and Discount
+* Validating Order Date and Ship Date formats
+* Checking unusual Quantity values
+* Removing duplicate records
+* Loading the cleaned dataset into Excel for further analysis
 
-* Microsoft Excel
+## Exploratory Data Analysis
 
-  * Pivot Tables
-  * Excel formulas
-  * Data cleaning
-  * Data analysis
-  * Data visualization
-  * Dashboard development
+The analysis includes:
+
+* Overall sales and profitability analysis
+* Regional sales comparison
+* Regional profit comparison
+* Regional profit margin analysis
+* Sub-category sales and profit analysis
+* Discount analysis
+* Regional and sub-category profitability comparison
+
+## Key KPIs
+
+| KPI                   |       Result |
+| --------------------- | -----------: |
+| Total Sales           | 2,297,200.86 |
+| Total Profit          |   286,397.02 |
+| Overall Profit Margin |          12% |
+| Total Orders          |        5,011 |
+| Total Customers       |          793 |
 
 ## Key Findings
 
-The analysis identified several notable findings:
+Several findings were identified from the analysis:
 
-* West is the strongest region in terms of both sales and profit margin.
-* Central generates substantial sales but has the lowest profit margin among the four regions.
-* Several sub-categories generate negative profit margins, particularly in the Central region.
-* Higher discount levels generally show a negative relationship with profit margin in the analyzed data.
-* Several sub-categories show substantial profitability differences between Central and West, indicating potential opportunities to investigate pricing, discount policies, and product mix.
+* **West** generated the highest sales at approximately **725K** and also achieved the highest regional profit margin at approximately **15%**.
+* **Central** generated approximately **501K in sales** but had the lowest regional profit margin at approximately **8%**.
+* **East** generated approximately **679K in sales** with a profit margin of approximately **13%**.
+* **South** generated approximately **392K in sales** with a profit margin of approximately **12%**.
+* Several sub-categories generated negative profitability in specific regions.
+* **Tables** showed particularly weak profitability in Central, East, and South.
+* Higher discount levels were observed in several low-profit or loss-making sub-categories, suggesting that discount strategy may be an area worth investigating further.
+* Profitability varied substantially between regions even for the same sub-category, indicating that regional performance should not be evaluated based on sales alone.
+
+## Business Insights
+
+The analysis suggests several areas that could be investigated further:
+
+1. Review high-discount transactions associated with low or negative profit margins.
+2. Investigate underperforming sub-categories, particularly where losses occur despite significant sales.
+3. Compare regional pricing and discount strategies.
+4. Evaluate product mix and profitability differences between regions.
+5. Monitor profit margin alongside sales when evaluating regional performance.
+
+## Dashboard
+
+The project includes an Excel dashboard summarizing key sales and profitability metrics, regional performance, sub-category performance, discount patterns, and profitability insights.
+
+A PDF version of the dashboard is also provided in this repository.
+
+## Tools & Skills
+
+**Tools**
+
+* Microsoft Excel
+* Power Query
+* Pivot Tables
+* Excel formulas
+* Data visualization
+
+**Analytical Skills**
+
+* Data Cleaning
+* Exploratory Data Analysis
+* KPI Analysis
+* Profitability Analysis
+* Regional Performance Analysis
+* Data Visualization
+* Business Insight Generation
+
+## Project Structure
+
+```text
+superstore-sales-profitability-analysis/
+│
+├── README.md
+├── Superstore_Sales_Profitability_Analysis.xlsx
+└── Superstore_Sales_Profitability_Dashboard.pdf
+```
 
 ## Deliverables
 
-The main deliverable is the Excel analysis workbook containing:
+**Excel Workbook**
 
-* README / project documentation
-* Raw dataset
-* Cleaned dataset
-* Exploratory Data Analysis
+Contains the complete analysis workflow, including:
+
+* Raw Data
+* Cleaning Data
+* EDA
 * KPI Summary
-* Sales & Profitability Dashboard
+* Dashboard
 
-## Business Recommendation
+**Dashboard PDF**
 
-Based on the analysis, management could further investigate:
-
-* High-discount transactions associated with low or negative profitability
-* Underperforming sub-categories in the Central region
-* Differences in pricing and discount strategies between regions
-* Product mix and profitability drivers across regions
+A presentation-ready version of the final Excel dashboard.
 
 ## Note
 
-This project is a portfolio analysis based on a public/sample Superstore dataset. The findings are intended for analytical practice and demonstration purposes and should not be interpreted as actual company performance.
+This project uses the Superstore dataset for portfolio and analytical practice purposes. The findings are intended to demonstrate the analytical process and should not be interpreted as actual company performance.
